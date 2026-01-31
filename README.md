@@ -23,6 +23,11 @@ export OPENAI_API_KEY=<your_api_key>
 export OPENAI_API_HOST=<your_custom_api_host_url>
 ```
 
+## Dependencies
+- **Go**: Version 1.18 or higher.
+- **Environment Variables**: `OPENAI_API_KEY` is required.
+- **System Tools** (Linux only): `xclip` or `xsel` are required for clipboard support (via `aoi` dependency).
+
 ## Usage
 ### To create a talk with two AI automatically
 

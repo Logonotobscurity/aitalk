@@ -19,6 +19,11 @@ export OPENAI_API_KEY=<your_api_key>
 export OPENAI_API_HOST=<your_custom_api_host_url>
 ```
 
+## 依赖项
+- **Go**: 1.18 或更高版本。
+- **环境变量**: `OPENAI_API_KEY` 是必须的。
+- **系统工具** (仅限 Linux): 需要 `xclip` 或 `xsel` 以支持剪贴板功能 (通过 `aoi` 依赖)。
+
 ## 使用方法
 
 ### 两个 AI 自动对话
